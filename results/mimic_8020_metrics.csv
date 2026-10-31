@@ -1,0 +1,9 @@
+split,model,sample,RMSE,MAE,MAPE_%
+80/20,Prophet,in,9.83,7.63,49.03
+80/20,Prophet,out,10.09,8.07,56.96
+80/20,Naive (yesterday),in,12.22,9.49,56.13
+80/20,Naive (yesterday),out,12.4,9.56,61.47
+60/40,Prophet,in,9.91,7.72,48.0
+60/40,Prophet,out,10.02,7.76,50.32
+60/40,Naive (yesterday),in,12.26,9.6,54.65
+60/40,Naive (yesterday),out,12.26,9.37,61.0
