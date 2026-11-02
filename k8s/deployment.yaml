@@ -23,13 +23,13 @@ spec:
               containerPort: 8080
           env:
             - name: LIMS_WORK_PER_TEST
-              value: "2000"
+              value: "20000"
           resources:
             requests:
               cpu: 250m
               memory: 512Mi
             limits:
-              cpu: 500m
+              cpu: 1000m
               memory: 768Mi
           startupProbe:
             httpGet: { path: /actuator/health/liveness, port: http }
