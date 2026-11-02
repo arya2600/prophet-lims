@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lims-api
+  namespace: lims
+  labels:
+    app: lims-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: lims-api
+  template:
+    metadata:
+      labels:
+        app: lims-api
+    spec:
+      containers:
+        - name: lims-api
+          image: limsacr001985.azurecr.io/lims-api:0.1
+          ports:
+            - name: http
+              containerPort: 8080
+          env:
+            - name: LIMS_WORK_PER_TEST
+              value: "2000"
+          resources:
+            requests:
+              cpu: 250m
+              memory: 512Mi
+            limits:
+              cpu: 500m
+              memory: 768Mi
+          startupProbe:
+            httpGet: { path: /actuator/health/liveness, port: http }
+            periodSeconds: 2
+            failureThreshold: 60
+          readinessProbe:
+            httpGet: { path: /actuator/health/readiness, port: http }
+            periodSeconds: 5
+          livenessProbe:
+            httpGet: { path: /actuator/health/liveness, port: http }
+            periodSeconds: 10

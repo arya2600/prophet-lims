@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lims-api
+  namespace: lims
+  labels:
+    app: lims-api
+spec:
+  selector:
+    app: lims-api
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
