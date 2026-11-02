@@ -6,7 +6,6 @@ metadata:
   labels:
     app: lims-api
 spec:
-  replicas: 1
   selector:
     matchLabels:
       app: lims-api
