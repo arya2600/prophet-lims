@@ -1,0 +1,7 @@
+model,RMSE_in,RMSE_next30d,MAE_next30d,RMSE_on_holiday
+plain,220.2,232.83,152.04,389.09
+plain + IE (per-holiday),210.69,231.43,146.23,400.98
+plain + IE (shared effect),210.69,221.18,137.87,146.98
+batch,169.81,174.68,138.13,371.27
+batch + IE (per-holiday),158.74,170.34,132.28,375.8
+batch + IE (shared effect),158.77,158.01,124.31,137.36
