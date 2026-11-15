@@ -1,0 +1,8 @@
+dataset,model,RMSE_in,RMSE_next_year,MAE_next_year,MAPE_next_year_%,RMSE_on_holidays
+MIMIC-IV (US hospital),no holidays (multiplicative),53.0,70.11,57.17,9.95,93.54
+MIMIC-IV (US hospital),US holidays (multiplicative),52.6,71.83,58.47,10.2,100.87
+MIMIC-IV (US hospital),US holidays (additive),52.6,70.95,57.74,10.07,98.0
+MIMIC-IV (US hospital),IE holidays (multiplicative) - mismatch check,52.85,70.33,57.37,9.99,91.7
+Generated LIMS (Irish calendar),no holidays (multiplicative),1367.71,1443.46,734.49,5.52,7625.0
+Generated LIMS (Irish calendar),IE holidays (multiplicative),564.67,582.01,427.0,2.86,1911.6
+Generated LIMS (Irish calendar),IE holidays (additive),564.51,581.88,426.62,2.85,1910.74
