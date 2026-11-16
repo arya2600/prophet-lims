@@ -9,16 +9,22 @@ MEDIUM='{"testCount":10}'
 LARGE='{"testCount":21}'
 BATCH='{"samples":[{"testCount":9},{"testCount":9},{"testCount":9},{"testCount":9},{"testCount":9},{"testCount":9},{"testCount":9},{"testCount":9},{"testCount":9},{"testCount":9}]}'
 
+# Keep running even if warm-up requests are slow; measure slow responses instead of dropping them
+OPTS="-t 58s -p 50,95,99 -allow-initial-errors -timeout 30s"
+
 stream() {   # minute name qps connections url payload
   min=$1; name=$2; qps=$3; c=$4; url=$5; payload=$6
   awk -v q="$qps" 'BEGIN{exit !(q>0)}' || return 0
   if [ -n "$payload" ]; then
-    out=$(fortio load -qps "$qps" -t 58s -c "$c" -p "50,95,99" \
-          -content-type application/json -payload "$payload" "$url" 2>&1)
+    out=$(fortio load $OPTS -qps "$qps" -c "$c" -content-type application/json -payload "$payload" "$url" 2>&1)
   else
-    out=$(fortio load -qps "$qps" -t 58s -c "$c" -p "50,95,99" "$url" 2>&1)
+    out=$(fortio load $OPTS -qps "$qps" -c "$c" "$url" 2>&1)
   fi
-  echo "min=$min stream=$name target_qps=$qps | $(echo "$out" | grep -E '^Code|All done' | tr '\n' ' ')"
+  summary=$(echo "$out" | grep -E '^Code|All done' | tr '\n' ' ')
+  if [ -z "$summary" ]; then
+    summary="NO SUMMARY - last lines: $(echo "$out" | tail -3 | tr '\n' ' ')"
+  fi
+  echo "min=$min stream=$name target_qps=$qps | $summary"
 }
 
 START=$(date +%s)
