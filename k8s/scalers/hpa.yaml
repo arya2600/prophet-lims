@@ -9,7 +9,7 @@ spec:
     kind: Deployment
     name: lims-api
   minReplicas: 1
-  maxReplicas: 7
+  maxReplicas: 6
   metrics:
     - type: Resource
       resource:
