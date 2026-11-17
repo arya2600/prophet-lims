@@ -1,0 +1,143 @@
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: lims-api-scheduled
+  namespace: lims
+spec:
+  scaleTargetRef:
+    name: lims-api
+  pollingInterval: 15
+  minReplicaCount: 1
+  maxReplicaCount: 7
+  advanced:
+    horizontalPodAutoscalerConfig:
+      behavior:
+        scaleUp:
+          stabilizationWindowSeconds: 0
+        scaleDown:
+          stabilizationWindowSeconds: 60
+  triggers:
+    - type: cpu
+      metricType: Utilization
+      metadata:
+        value: "70"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "33 14 * * *"
+        end: "39 14 * * *"
+        desiredReplicas: "2"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "43 14 * * *"
+        end: "49 14 * * *"
+        desiredReplicas: "2"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "48 14 * * *"
+        end: "54 14 * * *"
+        desiredReplicas: "2"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "53 14 * * *"
+        end: "59 14 * * *"
+        desiredReplicas: "2"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "58 14 * * *"
+        end: "4 15 * * *"
+        desiredReplicas: "4"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "3 15 * * *"
+        end: "9 15 * * *"
+        desiredReplicas: "4"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "8 15 * * *"
+        end: "14 15 * * *"
+        desiredReplicas: "3"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "13 15 * * *"
+        end: "19 15 * * *"
+        desiredReplicas: "3"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "18 15 * * *"
+        end: "24 15 * * *"
+        desiredReplicas: "3"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "23 15 * * *"
+        end: "29 15 * * *"
+        desiredReplicas: "3"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "28 15 * * *"
+        end: "34 15 * * *"
+        desiredReplicas: "3"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "33 15 * * *"
+        end: "39 15 * * *"
+        desiredReplicas: "3"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "38 15 * * *"
+        end: "44 15 * * *"
+        desiredReplicas: "3"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "43 15 * * *"
+        end: "49 15 * * *"
+        desiredReplicas: "3"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "48 15 * * *"
+        end: "54 15 * * *"
+        desiredReplicas: "3"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "53 15 * * *"
+        end: "59 15 * * *"
+        desiredReplicas: "2"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "58 15 * * *"
+        end: "4 16 * * *"
+        desiredReplicas: "2"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "3 16 * * *"
+        end: "9 16 * * *"
+        desiredReplicas: "2"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "8 16 * * *"
+        end: "14 16 * * *"
+        desiredReplicas: "2"
+    - type: cron
+      metadata:
+        timezone: Europe/Dublin
+        start: "18 16 * * *"
+        end: "24 16 * * *"
+        desiredReplicas: "2"

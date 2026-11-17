@@ -1,0 +1,44 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: forecaster
+  namespace: lims
+  labels: { app: forecaster }
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: forecaster }
+  template:
+    metadata:
+      labels: { app: forecaster }
+    spec:
+      containers:
+        - name: forecaster
+          image: python:3.12-alpine
+          command: ["python", "-u", "/forecasts/forecaster.py"]
+          env:
+            - { name: PATTERN, value: "steady" }
+            - { name: START_EPOCH, value: "0" }
+            - { name: LEAD_SECONDS, value: "60" }
+            - { name: SECONDS_PER_SIM_HOUR, value: "300" }
+          ports:
+            - { name: http, containerPort: 8080 }
+          resources:
+            requests: { cpu: 20m, memory: 32Mi }
+            limits:   { cpu: 200m, memory: 64Mi }
+          volumeMounts:
+            - { name: forecasts, mountPath: /forecasts }
+      volumes:
+        - name: forecasts
+          configMap: { name: forecaster }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: forecaster
+  namespace: lims
+  labels: { app: forecaster }
+spec:
+  selector: { app: forecaster }
+  ports:
+    - { name: http, port: 80, targetPort: http }
