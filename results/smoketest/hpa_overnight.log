@@ -1,0 +1,22 @@
+REPLAY_START_EPOCH=1794938582 PLAN=/plan/plan.csv
+=== minute 0 (simulated hour 0)
+min=0 stream=results target_qps=3.57 | Code 200 : 200 (100.0 %) All done 200 calls (plus 8 warmup) 41.767 ms avg, 3.6 qps 
+min=0 stream=large target_qps=2.12 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 1084.463 ms avg, 2.1 qps 
+min=0 stream=small target_qps=4.24 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 110.898 ms avg, 4.2 qps 
+min=0 stream=medium target_qps=4.24 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 505.714 ms avg, 4.2 qps 
+=== minute 1 (simulated hour 0)
+min=1 stream=results target_qps=3.57 | Code 200 : 200 (100.0 %) All done 200 calls (plus 8 warmup) 32.670 ms avg, 3.6 qps 
+min=1 stream=large target_qps=2.12 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 1076.381 ms avg, 2.1 qps 
+min=1 stream=small target_qps=4.24 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 96.280 ms avg, 4.2 qps 
+min=1 stream=medium target_qps=4.24 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 500.515 ms avg, 4.2 qps 
+=== minute 2 (simulated hour 0)
+min=2 stream=large target_qps=2.12 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 545.131 ms avg, 2.1 qps 
+min=2 stream=results target_qps=3.57 | Code 200 : 200 (100.0 %) All done 200 calls (plus 8 warmup) 24.492 ms avg, 3.6 qps 
+min=2 stream=small target_qps=4.24 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 43.327 ms avg, 4.2 qps 
+min=2 stream=medium target_qps=4.24 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 243.512 ms avg, 4.2 qps 
+=== minute 3 (simulated hour 0)
+min=3 stream=large target_qps=2.12 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 588.022 ms avg, 2.1 qps 
+min=3 stream=results target_qps=3.57 | Code 200 : 200 (100.0 %) All done 200 calls (plus 8 warmup) 17.464 ms avg, 3.6 qps 
+min=3 stream=small target_qps=4.24 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 68.579 ms avg, 4.2 qps 
+min=3 stream=medium target_qps=4.24 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 256.652 ms avg, 4.2 qps 
+REPLAY_END_EPOCH=1794938820

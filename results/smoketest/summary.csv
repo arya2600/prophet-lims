@@ -1,0 +1,4 @@
+run,strategy,pattern,sla_samples_%,p95_samples_ms,sla_batches_%,p95_batches_ms,sla_results_%,p95_results_ms,sla_overall_%,requests,errors_5xx,scaleup_events,ready_in_time_%,mean_scaleout_lag_s,max_scaleout_lag_s,mean_scaledown_s,under_pod_min,over_pod_min,pod_hours,est_cost_eur
+hpa_overnight,hpa,overnight,91.65,1063.0,,,99.6,51.9,93.58,3237,0,1,0.0,120.0,120.0,,2.0,0.0,0.1,0.0013
+scheduled_overnight,scheduled,overnight,98.03,683.3,,,99.88,30.9,98.49,3330,0,1,100.0,0.0,0.0,,0.0,2.0,0.167,0.0021
+predictive_overnight,predictive,overnight,98.61,761.7,,,99.77,25.3,98.9,3330,0,1,100.0,0.0,0.0,,0.0,0.0,0.133,0.0017

@@ -1,0 +1,4 @@
+run_id,strategy,pattern,minutes,planned_start,replay_start,replay_end,status
+hpa_overnight,hpa,overnight,4,1794938580,1794938582,1794938820,ok
+scheduled_overnight,scheduled,overnight,4,1794939000,1794939002,1794939240,ok
+predictive_overnight,predictive,overnight,4,1794939420,1794939423,1794939661,ok
