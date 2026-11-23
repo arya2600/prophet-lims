@@ -1,0 +1,4 @@
+model,RMSE_in,RMSE_next_year,MAPE_next_year_%
+weekly only,55.35,80.87,11.9
+weekly + yearly,53.01,69.67,9.88
+weekly + yearly + US holidays,52.61,71.81,10.19
