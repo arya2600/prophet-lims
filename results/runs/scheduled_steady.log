@@ -1,0 +1,602 @@
+REPLAY_START_EPOCH=1795465863 PLAN=/plan/plan.csv
+=== minute 0 (simulated hour 0)
+min=0 stream=results target_qps=3.47 | Code 200 : 200 (100.0 %) All done 200 calls (plus 8 warmup) 23.474 ms avg, 3.5 qps 
+min=0 stream=small target_qps=5.63 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 53.516 ms avg, 5.6 qps 
+min=0 stream=medium target_qps=5.63 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 262.976 ms avg, 5.6 qps 
+min=0 stream=large target_qps=2.82 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 685.625 ms avg, 2.8 qps 
+=== minute 1 (simulated hour 0)
+min=1 stream=small target_qps=5.63 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 50.472 ms avg, 5.6 qps 
+min=1 stream=results target_qps=3.47 | Code 200 : 200 (100.0 %) All done 200 calls (plus 8 warmup) 11.833 ms avg, 3.5 qps 
+min=1 stream=medium target_qps=5.63 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 236.820 ms avg, 5.6 qps 
+min=1 stream=large target_qps=2.82 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 609.804 ms avg, 2.8 qps 
+=== minute 2 (simulated hour 0)
+min=2 stream=small target_qps=5.63 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 46.437 ms avg, 5.6 qps 
+min=2 stream=results target_qps=3.47 | Code 200 : 200 (100.0 %) All done 200 calls (plus 8 warmup) 10.720 ms avg, 3.5 qps 
+min=2 stream=medium target_qps=5.63 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 275.496 ms avg, 5.6 qps 
+min=2 stream=large target_qps=2.82 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 554.734 ms avg, 2.8 qps 
+=== minute 3 (simulated hour 0)
+min=3 stream=small target_qps=5.63 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 43.841 ms avg, 5.6 qps 
+min=3 stream=results target_qps=3.47 | Code 200 : 200 (100.0 %) All done 200 calls (plus 8 warmup) 15.382 ms avg, 3.5 qps 
+min=3 stream=medium target_qps=5.63 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 203.464 ms avg, 5.6 qps 
+min=3 stream=large target_qps=2.82 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 455.859 ms avg, 2.8 qps 
+=== minute 4 (simulated hour 0)
+min=4 stream=small target_qps=5.63 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 50.014 ms avg, 5.6 qps 
+min=4 stream=results target_qps=3.47 | Code 200 : 200 (100.0 %) All done 200 calls (plus 8 warmup) 14.749 ms avg, 3.5 qps 
+min=4 stream=medium target_qps=5.63 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 200.662 ms avg, 5.6 qps 
+min=4 stream=large target_qps=2.82 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 425.108 ms avg, 2.8 qps 
+=== minute 5 (simulated hour 1)
+min=5 stream=large target_qps=1.31 | Code 200 : 64 (100.0 %) All done 64 calls (plus 16 warmup) 371.713 ms avg, 1.3 qps 
+min=5 stream=small target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 38.121 ms avg, 2.6 qps 
+min=5 stream=medium target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 185.823 ms avg, 2.6 qps 
+min=5 stream=results target_qps=7.04 | Code 200 : 408 (100.0 %) All done 408 calls (plus 8 warmup) 12.706 ms avg, 7.0 qps 
+=== minute 6 (simulated hour 1)
+min=6 stream=large target_qps=1.31 | Code 200 : 64 (100.0 %) All done 64 calls (plus 16 warmup) 383.713 ms avg, 1.3 qps 
+min=6 stream=small target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 46.447 ms avg, 2.6 qps 
+min=6 stream=medium target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 185.491 ms avg, 2.6 qps 
+min=6 stream=results target_qps=7.04 | Code 200 : 408 (100.0 %) All done 408 calls (plus 8 warmup) 9.065 ms avg, 7.0 qps 
+=== minute 7 (simulated hour 1)
+min=7 stream=large target_qps=1.31 | Code 200 : 64 (100.0 %) All done 64 calls (plus 16 warmup) 472.737 ms avg, 1.3 qps 
+min=7 stream=small target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 42.818 ms avg, 2.6 qps 
+min=7 stream=medium target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 187.227 ms avg, 2.6 qps 
+min=7 stream=results target_qps=7.04 | Code 200 : 408 (100.0 %) All done 408 calls (plus 8 warmup) 9.225 ms avg, 7.0 qps 
+=== minute 8 (simulated hour 1)
+min=8 stream=large target_qps=1.31 | Code 200 : 64 (100.0 %) All done 64 calls (plus 16 warmup) 572.511 ms avg, 1.3 qps 
+min=8 stream=small target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 68.600 ms avg, 2.6 qps 
+min=8 stream=medium target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 277.991 ms avg, 2.6 qps 
+min=8 stream=results target_qps=7.04 | Code 200 : 408 (100.0 %) All done 408 calls (plus 8 warmup) 11.845 ms avg, 7.0 qps 
+=== minute 9 (simulated hour 1)
+min=9 stream=large target_qps=1.31 | Code 200 : 64 (100.0 %) All done 64 calls (plus 16 warmup) 660.276 ms avg, 1.3 qps 
+min=9 stream=small target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 39.261 ms avg, 2.6 qps 
+min=9 stream=medium target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 236.991 ms avg, 2.6 qps 
+min=9 stream=results target_qps=7.04 | Code 200 : 408 (100.0 %) All done 408 calls (plus 8 warmup) 15.192 ms avg, 7.0 qps 
+=== minute 10 (simulated hour 2)
+min=10 stream=results target_qps=3.28 | Code 200 : 184 (100.0 %) All done 184 calls (plus 8 warmup) 14.505 ms avg, 3.3 qps 
+min=10 stream=small target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 46.415 ms avg, 3.9 qps 
+min=10 stream=medium target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 244.185 ms avg, 3.9 qps 
+min=10 stream=large target_qps=1.97 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 579.919 ms avg, 1.9 qps 
+=== minute 11 (simulated hour 2)
+min=11 stream=results target_qps=3.28 | Code 200 : 184 (100.0 %) All done 184 calls (plus 8 warmup) 15.460 ms avg, 3.3 qps 
+min=11 stream=small target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 45.316 ms avg, 3.9 qps 
+min=11 stream=medium target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 235.239 ms avg, 3.9 qps 
+min=11 stream=large target_qps=1.97 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 524.000 ms avg, 1.9 qps 
+=== minute 12 (simulated hour 2)
+min=12 stream=results target_qps=3.28 | Code 200 : 184 (100.0 %) All done 184 calls (plus 8 warmup) 17.126 ms avg, 3.3 qps 
+min=12 stream=small target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 56.604 ms avg, 3.9 qps 
+min=12 stream=medium target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 280.826 ms avg, 3.9 qps 
+min=12 stream=large target_qps=1.97 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 551.103 ms avg, 1.9 qps 
+=== minute 13 (simulated hour 2)
+min=13 stream=results target_qps=3.28 | Code 200 : 184 (100.0 %) All done 184 calls (plus 8 warmup) 11.243 ms avg, 3.3 qps 
+min=13 stream=small target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 47.229 ms avg, 3.9 qps 
+min=13 stream=medium target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 248.321 ms avg, 3.9 qps 
+min=13 stream=large target_qps=1.97 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 603.486 ms avg, 1.9 qps 
+=== minute 14 (simulated hour 2)
+min=14 stream=results target_qps=3.28 | Code 200 : 184 (100.0 %) All done 184 calls (plus 8 warmup) 14.177 ms avg, 3.3 qps 
+min=14 stream=small target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 44.437 ms avg, 3.9 qps 
+min=14 stream=medium target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 239.719 ms avg, 3.9 qps 
+min=14 stream=large target_qps=1.97 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 557.551 ms avg, 1.9 qps 
+=== minute 15 (simulated hour 3)
+min=15 stream=large target_qps=2.08 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 544.379 ms avg, 2.1 qps 
+min=15 stream=results target_qps=4.92 | Code 200 : 280 (100.0 %) All done 280 calls (plus 8 warmup) 13.904 ms avg, 4.9 qps 
+min=15 stream=small target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 39.268 ms avg, 4.2 qps 
+min=15 stream=medium target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 250.488 ms avg, 4.1 qps 
+=== minute 16 (simulated hour 3)
+min=16 stream=large target_qps=2.08 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 628.289 ms avg, 2.1 qps 
+min=16 stream=results target_qps=4.92 | Code 200 : 280 (100.0 %) All done 280 calls (plus 8 warmup) 10.221 ms avg, 4.9 qps 
+min=16 stream=small target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 40.503 ms avg, 4.2 qps 
+min=16 stream=medium target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 227.575 ms avg, 4.1 qps 
+=== minute 17 (simulated hour 3)
+min=17 stream=large target_qps=2.08 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 528.236 ms avg, 2.1 qps 
+min=17 stream=results target_qps=4.92 | Code 200 : 280 (100.0 %) All done 280 calls (plus 8 warmup) 15.449 ms avg, 4.9 qps 
+min=17 stream=small target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 44.329 ms avg, 4.2 qps 
+min=17 stream=medium target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 243.185 ms avg, 4.1 qps 
+=== minute 18 (simulated hour 3)
+min=18 stream=large target_qps=2.08 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 538.764 ms avg, 2.1 qps 
+min=18 stream=results target_qps=4.92 | Code 200 : 280 (100.0 %) All done 280 calls (plus 8 warmup) 12.780 ms avg, 4.9 qps 
+min=18 stream=small target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 53.444 ms avg, 4.2 qps 
+min=18 stream=medium target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 240.926 ms avg, 4.1 qps 
+=== minute 19 (simulated hour 3)
+min=19 stream=large target_qps=2.08 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 541.631 ms avg, 2.1 qps 
+min=19 stream=results target_qps=4.92 | Code 200 : 280 (100.0 %) All done 280 calls (plus 8 warmup) 13.753 ms avg, 4.9 qps 
+min=19 stream=small target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 43.054 ms avg, 4.2 qps 
+min=19 stream=medium target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 233.188 ms avg, 4.1 qps 
+=== minute 20 (simulated hour 4)
+min=20 stream=large target_qps=3.01 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 608.070 ms avg, 3.0 qps 
+min=20 stream=small target_qps=6.02 | Code 200 : 336 (100.0 %) All done 336 calls (plus 16 warmup) 37.902 ms avg, 6.0 qps 
+min=20 stream=results target_qps=5.21 | Code 200 : 296 (100.0 %) All done 296 calls (plus 8 warmup) 21.544 ms avg, 5.2 qps 
+min=20 stream=medium target_qps=6.02 | Code 200 : 336 (100.0 %) All done 336 calls (plus 16 warmup) 414.664 ms avg, 6.0 qps 
+=== minute 21 (simulated hour 4)
+min=21 stream=large target_qps=3.01 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 681.849 ms avg, 3.0 qps 
+min=21 stream=small target_qps=6.02 | Code 200 : 336 (100.0 %) All done 336 calls (plus 16 warmup) 51.827 ms avg, 6.0 qps 
+min=21 stream=results target_qps=5.21 | Code 200 : 296 (100.0 %) All done 296 calls (plus 8 warmup) 18.884 ms avg, 5.2 qps 
+min=21 stream=medium target_qps=6.02 | Code 200 : 336 (100.0 %) All done 336 calls (plus 16 warmup) 249.166 ms avg, 6.0 qps 
+=== minute 22 (simulated hour 4)
+min=22 stream=large target_qps=3.01 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 467.285 ms avg, 3.0 qps 
+min=22 stream=small target_qps=6.02 | Code 200 : 336 (100.0 %) All done 336 calls (plus 16 warmup) 64.453 ms avg, 6.0 qps 
+min=22 stream=results target_qps=5.21 | Code 200 : 296 (100.0 %) All done 296 calls (plus 8 warmup) 19.769 ms avg, 5.2 qps 
+min=22 stream=medium target_qps=6.02 | Code 200 : 336 (100.0 %) All done 336 calls (plus 16 warmup) 191.004 ms avg, 6.0 qps 
+=== minute 23 (simulated hour 4)
+min=23 stream=large target_qps=3.01 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 613.286 ms avg, 3.0 qps 
+min=23 stream=small target_qps=6.02 | Code 200 : 336 (100.0 %) All done 336 calls (plus 16 warmup) 39.164 ms avg, 6.0 qps 
+min=23 stream=medium target_qps=6.02 | Code 200 : 336 (100.0 %) All done 336 calls (plus 16 warmup) 192.419 ms avg, 6.0 qps 
+min=23 stream=results target_qps=5.21 | Code 200 : 296 (100.0 %) All done 296 calls (plus 8 warmup) 13.482 ms avg, 5.2 qps 
+=== minute 24 (simulated hour 4)
+min=24 stream=large target_qps=3.01 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 427.944 ms avg, 3.0 qps 
+min=24 stream=small target_qps=6.02 | Code 200 : 336 (100.0 %) All done 336 calls (plus 16 warmup) 44.588 ms avg, 6.0 qps 
+min=24 stream=medium target_qps=6.02 | Code 200 : 336 (100.0 %) All done 336 calls (plus 16 warmup) 204.776 ms avg, 6.0 qps 
+min=24 stream=results target_qps=5.21 | Code 200 : 296 (100.0 %) All done 296 calls (plus 8 warmup) 16.008 ms avg, 5.2 qps 
+=== minute 25 (simulated hour 5)
+min=25 stream=small target_qps=11.57 | Code 200 : 656 (100.0 %) All done 656 calls (plus 16 warmup) 66.083 ms avg, 11.5 qps 
+min=25 stream=results target_qps=7.52 | Code 200 : 432 (100.0 %) All done 432 calls (plus 8 warmup) 22.397 ms avg, 7.5 qps 
+min=25 stream=large target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 417.315 ms avg, 5.7 qps 
+min=25 stream=medium target_qps=11.57 | Code 200 : 656 (100.0 %) All done 656 calls (plus 16 warmup) 198.604 ms avg, 11.5 qps 
+=== minute 26 (simulated hour 5)
+min=26 stream=large target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 460.742 ms avg, 5.7 qps 
+min=26 stream=small target_qps=11.57 | Code 200 : 656 (100.0 %) All done 656 calls (plus 16 warmup) 45.092 ms avg, 11.6 qps 
+min=26 stream=results target_qps=7.52 | Code 200 : 432 (100.0 %) All done 432 calls (plus 8 warmup) 21.114 ms avg, 7.5 qps 
+min=26 stream=medium target_qps=11.57 | Code 200 : 656 (100.0 %) All done 656 calls (plus 16 warmup) 228.774 ms avg, 11.5 qps 
+=== minute 27 (simulated hour 5)
+min=27 stream=large target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 401.745 ms avg, 5.7 qps 
+min=27 stream=small target_qps=11.57 | Code 200 : 656 (100.0 %) All done 656 calls (plus 16 warmup) 32.010 ms avg, 11.6 qps 
+min=27 stream=results target_qps=7.52 | Code 200 : 432 (100.0 %) All done 432 calls (plus 8 warmup) 15.409 ms avg, 7.5 qps 
+min=27 stream=medium target_qps=11.57 | Code 200 : 656 (100.0 %) All done 656 calls (plus 16 warmup) 174.921 ms avg, 11.5 qps 
+=== minute 28 (simulated hour 5)
+min=28 stream=large target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 394.179 ms avg, 5.7 qps 
+min=28 stream=small target_qps=11.57 | Code 200 : 656 (100.0 %) All done 656 calls (plus 16 warmup) 40.399 ms avg, 11.6 qps 
+min=28 stream=results target_qps=7.52 | Code 200 : 432 (100.0 %) All done 432 calls (plus 8 warmup) 16.416 ms avg, 7.5 qps 
+min=28 stream=medium target_qps=11.57 | Code 200 : 656 (100.0 %) All done 656 calls (plus 16 warmup) 179.234 ms avg, 11.5 qps 
+=== minute 29 (simulated hour 5)
+min=29 stream=small target_qps=11.57 | Code 200 : 656 (100.0 %) All done 656 calls (plus 16 warmup) 55.188 ms avg, 11.6 qps 
+min=29 stream=results target_qps=7.52 | Code 200 : 432 (100.0 %) All done 432 calls (plus 8 warmup) 16.336 ms avg, 7.5 qps 
+min=29 stream=large target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 400.149 ms avg, 5.7 qps 
+min=29 stream=medium target_qps=11.57 | Code 200 : 656 (100.0 %) All done 656 calls (plus 16 warmup) 176.750 ms avg, 11.5 qps 
+=== minute 30 (simulated hour 6)
+min=30 stream=small target_qps=12.88 | Code 200 : 736 (100.0 %) All done 736 calls (plus 16 warmup) 45.930 ms avg, 12.9 qps 
+min=30 stream=results target_qps=14.46 | Code 200 : 832 (100.0 %) All done 832 calls (plus 8 warmup) 17.658 ms avg, 14.5 qps 
+min=30 stream=medium target_qps=12.88 | Code 200 : 736 (100.0 %) All done 736 calls (plus 16 warmup) 179.868 ms avg, 12.8 qps 
+min=30 stream=large target_qps=6.44 | Code 200 : 368 (100.0 %) All done 368 calls (plus 16 warmup) 445.506 ms avg, 6.4 qps 
+=== minute 31 (simulated hour 6)
+min=31 stream=results target_qps=14.46 | Code 200 : 832 (100.0 %) All done 832 calls (plus 8 warmup) 24.036 ms avg, 14.5 qps 
+min=31 stream=small target_qps=12.88 | Code 200 : 736 (100.0 %) All done 736 calls (plus 16 warmup) 44.941 ms avg, 12.9 qps 
+min=31 stream=medium target_qps=12.88 | Code 200 : 736 (100.0 %) All done 736 calls (plus 16 warmup) 328.107 ms avg, 12.8 qps 
+min=31 stream=large target_qps=6.44 | Code 200 : 368 (100.0 %) All done 368 calls (plus 16 warmup) 426.840 ms avg, 6.4 qps 
+=== minute 32 (simulated hour 6)
+min=32 stream=small target_qps=12.88 | Code 200 : 736 (100.0 %) All done 736 calls (plus 16 warmup) 46.700 ms avg, 12.9 qps 
+min=32 stream=results target_qps=14.46 | Code 200 : 832 (100.0 %) All done 832 calls (plus 8 warmup) 21.017 ms avg, 14.5 qps 
+min=32 stream=medium target_qps=12.88 | Code 200 : 736 (100.0 %) All done 736 calls (plus 16 warmup) 171.023 ms avg, 12.8 qps 
+min=32 stream=large target_qps=6.44 | Code 200 : 368 (100.0 %) All done 368 calls (plus 16 warmup) 398.054 ms avg, 6.4 qps 
+=== minute 33 (simulated hour 6)
+min=33 stream=small target_qps=12.88 | Code 200 : 736 (100.0 %) All done 736 calls (plus 16 warmup) 43.389 ms avg, 12.9 qps 
+min=33 stream=results target_qps=14.46 | Code 200 : 832 (100.0 %) All done 832 calls (plus 8 warmup) 16.386 ms avg, 14.5 qps 
+min=33 stream=medium target_qps=12.88 | Code 200 : 736 (100.0 %) All done 736 calls (plus 16 warmup) 178.611 ms avg, 12.8 qps 
+min=33 stream=large target_qps=6.44 | Code 200 : 368 (100.0 %) All done 368 calls (plus 16 warmup) 411.896 ms avg, 6.4 qps 
+=== minute 34 (simulated hour 6)
+min=34 stream=small target_qps=12.88 | Code 200 : 736 (100.0 %) All done 736 calls (plus 16 warmup) 42.847 ms avg, 12.9 qps 
+min=34 stream=results target_qps=14.46 | Code 200 : 832 (100.0 %) All done 832 calls (plus 8 warmup) 13.059 ms avg, 14.5 qps 
+min=34 stream=medium target_qps=12.88 | Code 200 : 736 (100.0 %) All done 736 calls (plus 16 warmup) 168.399 ms avg, 12.8 qps 
+min=34 stream=large target_qps=6.44 | Code 200 : 368 (100.0 %) All done 368 calls (plus 16 warmup) 404.279 ms avg, 6.4 qps 
+=== minute 35 (simulated hour 7)
+min=35 stream=results target_qps=16.1 | Code 200 : 928 (100.0 %) All done 928 calls (plus 8 warmup) 11.461 ms avg, 16.1 qps 
+min=35 stream=small target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 39.984 ms avg, 9.5 qps 
+min=35 stream=medium target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 184.626 ms avg, 9.5 qps 
+min=35 stream=large target_qps=4.74 | Code 200 : 272 (100.0 %) All done 272 calls (plus 16 warmup) 336.800 ms avg, 4.7 qps 
+=== minute 36 (simulated hour 7)
+min=36 stream=results target_qps=16.1 | Code 200 : 928 (100.0 %) All done 928 calls (plus 8 warmup) 12.386 ms avg, 16.1 qps 
+min=36 stream=small target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 35.097 ms avg, 9.5 qps 
+min=36 stream=medium target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 166.627 ms avg, 9.5 qps 
+min=36 stream=large target_qps=4.74 | Code 200 : 272 (100.0 %) All done 272 calls (plus 16 warmup) 328.585 ms avg, 4.7 qps 
+=== minute 37 (simulated hour 7)
+min=37 stream=results target_qps=16.1 | Code 200 : 928 (100.0 %) All done 928 calls (plus 8 warmup) 13.770 ms avg, 16.1 qps 
+min=37 stream=small target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 35.460 ms avg, 9.5 qps 
+min=37 stream=medium target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 181.453 ms avg, 9.5 qps 
+min=37 stream=large target_qps=4.74 | Code 200 : 272 (100.0 %) All done 272 calls (plus 16 warmup) 401.883 ms avg, 4.7 qps 
+=== minute 38 (simulated hour 7)
+min=38 stream=small target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 35.779 ms avg, 9.5 qps 
+min=38 stream=results target_qps=16.1 | Code 200 : 928 (100.0 %) All done 928 calls (plus 8 warmup) 10.586 ms avg, 16.1 qps 
+min=38 stream=medium target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 156.440 ms avg, 9.5 qps 
+min=38 stream=large target_qps=4.74 | Code 200 : 272 (100.0 %) All done 272 calls (plus 16 warmup) 358.805 ms avg, 4.7 qps 
+=== minute 39 (simulated hour 7)
+min=39 stream=small target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 33.129 ms avg, 9.5 qps 
+min=39 stream=results target_qps=16.1 | Code 200 : 928 (100.0 %) All done 928 calls (plus 8 warmup) 11.909 ms avg, 16.1 qps 
+min=39 stream=medium target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 178.487 ms avg, 9.5 qps 
+min=39 stream=large target_qps=4.74 | Code 200 : 272 (100.0 %) All done 272 calls (plus 16 warmup) 341.843 ms avg, 4.7 qps 
+=== minute 40 (simulated hour 8)
+min=40 stream=large target_qps=4.05 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 360.193 ms avg, 4.0 qps 
+min=40 stream=results target_qps=11.86 | Code 200 : 680 (100.0 %) All done 680 calls (plus 8 warmup) 11.174 ms avg, 11.9 qps 
+min=40 stream=small target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 33.022 ms avg, 8.1 qps 
+min=40 stream=medium target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 143.380 ms avg, 8.1 qps 
+=== minute 41 (simulated hour 8)
+min=41 stream=large target_qps=4.05 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 336.697 ms avg, 4.0 qps 
+min=41 stream=results target_qps=11.86 | Code 200 : 680 (100.0 %) All done 680 calls (plus 8 warmup) 16.813 ms avg, 11.9 qps 
+min=41 stream=small target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 34.557 ms avg, 8.1 qps 
+min=41 stream=medium target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 169.432 ms avg, 8.1 qps 
+=== minute 42 (simulated hour 8)
+min=42 stream=large target_qps=4.05 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 341.233 ms avg, 4.0 qps 
+min=42 stream=results target_qps=11.86 | Code 200 : 680 (100.0 %) All done 680 calls (plus 8 warmup) 11.873 ms avg, 11.9 qps 
+min=42 stream=small target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 30.281 ms avg, 8.1 qps 
+min=42 stream=medium target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 184.268 ms avg, 8.1 qps 
+=== minute 43 (simulated hour 8)
+min=43 stream=large target_qps=4.05 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 411.180 ms avg, 4.0 qps 
+min=43 stream=results target_qps=11.86 | Code 200 : 680 (100.0 %) All done 680 calls (plus 8 warmup) 17.604 ms avg, 11.9 qps 
+min=43 stream=small target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 38.255 ms avg, 8.1 qps 
+min=43 stream=medium target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 196.667 ms avg, 8.1 qps 
+=== minute 44 (simulated hour 8)
+min=44 stream=large target_qps=4.05 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 465.832 ms avg, 4.0 qps 
+min=44 stream=results target_qps=11.86 | Code 200 : 680 (100.0 %) All done 680 calls (plus 8 warmup) 17.976 ms avg, 11.9 qps 
+min=44 stream=small target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 44.748 ms avg, 8.1 qps 
+min=44 stream=medium target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 206.712 ms avg, 8.0 qps 
+=== minute 45 (simulated hour 9)
+min=45 stream=results target_qps=10.12 | Code 200 : 584 (100.0 %) All done 584 calls (plus 8 warmup) 13.046 ms avg, 10.1 qps 
+min=45 stream=small target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 16 warmup) 55.001 ms avg, 8.9 qps 
+min=45 stream=medium target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 16 warmup) 192.463 ms avg, 8.8 qps 
+min=45 stream=large target_qps=4.43 | Code 200 : 256 (100.0 %) All done 256 calls (plus 16 warmup) 535.223 ms avg, 4.4 qps 
+=== minute 46 (simulated hour 9)
+min=46 stream=results target_qps=10.12 | Code 200 : 584 (100.0 %) All done 584 calls (plus 8 warmup) 21.844 ms avg, 10.1 qps 
+min=46 stream=small target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 16 warmup) 56.384 ms avg, 8.9 qps 
+min=46 stream=medium target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 16 warmup) 202.964 ms avg, 8.8 qps 
+min=46 stream=large target_qps=4.43 | Code 200 : 256 (100.0 %) All done 256 calls (plus 16 warmup) 507.358 ms avg, 4.4 qps 
+=== minute 47 (simulated hour 9)
+min=47 stream=results target_qps=10.12 | Code 200 : 584 (100.0 %) All done 584 calls (plus 8 warmup) 22.221 ms avg, 10.1 qps 
+min=47 stream=small target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 16 warmup) 63.003 ms avg, 8.9 qps 
+min=47 stream=medium target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 16 warmup) 250.563 ms avg, 8.8 qps 
+min=47 stream=large target_qps=4.43 | Code 200 : 256 (100.0 %) All done 256 calls (plus 16 warmup) 456.706 ms avg, 4.4 qps 
+=== minute 48 (simulated hour 9)
+min=48 stream=results target_qps=10.12 | Code 200 : 584 (100.0 %) All done 584 calls (plus 8 warmup) 26.441 ms avg, 10.1 qps 
+min=48 stream=small target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 16 warmup) 61.746 ms avg, 8.9 qps 
+min=48 stream=medium target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 16 warmup) 226.986 ms avg, 8.8 qps 
+min=48 stream=large target_qps=4.43 | Code 200 : 256 (100.0 %) All done 256 calls (plus 16 warmup) 539.949 ms avg, 4.4 qps 
+=== minute 49 (simulated hour 9)
+min=49 stream=results target_qps=10.12 | Code 200 : 584 (100.0 %) All done 584 calls (plus 8 warmup) 23.557 ms avg, 10.1 qps 
+min=49 stream=small target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 16 warmup) 46.335 ms avg, 8.9 qps 
+min=49 stream=medium target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 16 warmup) 197.746 ms avg, 8.8 qps 
+min=49 stream=large target_qps=4.43 | Code 200 : 256 (100.0 %) All done 256 calls (plus 16 warmup) 423.559 ms avg, 4.4 qps 
+=== minute 50 (simulated hour 10)
+min=50 stream=results target_qps=11.09 | Code 200 : 640 (100.0 %) All done 640 calls (plus 8 warmup) 17.602 ms avg, 11.1 qps 
+min=50 stream=small target_qps=10.03 | Code 200 : 576 (100.0 %) All done 576 calls (plus 16 warmup) 44.202 ms avg, 10.0 qps 
+min=50 stream=medium target_qps=10.03 | Code 200 : 576 (100.0 %) All done 576 calls (plus 16 warmup) 206.445 ms avg, 10.0 qps 
+min=50 stream=large target_qps=5.01 | Code 200 : 288 (100.0 %) All done 288 calls (plus 16 warmup) 398.651 ms avg, 5.0 qps 
+=== minute 51 (simulated hour 10)
+min=51 stream=results target_qps=11.09 | Code 200 : 640 (100.0 %) All done 640 calls (plus 8 warmup) 16.469 ms avg, 11.1 qps 
+min=51 stream=small target_qps=10.03 | Code 200 : 576 (100.0 %) All done 576 calls (plus 16 warmup) 38.256 ms avg, 10.0 qps 
+min=51 stream=medium target_qps=10.03 | Code 200 : 576 (100.0 %) All done 576 calls (plus 16 warmup) 185.732 ms avg, 10.0 qps 
+min=51 stream=large target_qps=5.01 | Code 200 : 288 (100.0 %) All done 288 calls (plus 16 warmup) 479.515 ms avg, 5.0 qps 
+=== minute 52 (simulated hour 10)
+min=52 stream=results target_qps=11.09 | Code 200 : 640 (100.0 %) All done 640 calls (plus 8 warmup) 19.222 ms avg, 11.1 qps 
+min=52 stream=small target_qps=10.03 | Code 200 : 576 (100.0 %) All done 576 calls (plus 16 warmup) 38.710 ms avg, 10.0 qps 
+min=52 stream=medium target_qps=10.03 | Code 200 : 576 (100.0 %) All done 576 calls (plus 16 warmup) 174.707 ms avg, 10.0 qps 
+min=52 stream=large target_qps=5.01 | Code 200 : 288 (100.0 %) All done 288 calls (plus 16 warmup) 347.271 ms avg, 5.0 qps 
+=== minute 53 (simulated hour 10)
+min=53 stream=small target_qps=10.03 | Code 200 : 576 (100.0 %) All done 576 calls (plus 16 warmup) 39.585 ms avg, 10.0 qps 
+min=53 stream=results target_qps=11.09 | Code 200 : 640 (100.0 %) All done 640 calls (plus 8 warmup) 12.885 ms avg, 11.1 qps 
+min=53 stream=medium target_qps=10.03 | Code 200 : 576 (100.0 %) All done 576 calls (plus 16 warmup) 168.493 ms avg, 10.0 qps 
+min=53 stream=large target_qps=5.01 | Code 200 : 288 (100.0 %) All done 288 calls (plus 16 warmup) 330.232 ms avg, 5.0 qps 
+=== minute 54 (simulated hour 10)
+min=54 stream=small target_qps=10.03 | Code 200 : 576 (100.0 %) All done 576 calls (plus 16 warmup) 33.789 ms avg, 10.0 qps 
+min=54 stream=results target_qps=11.09 | Code 200 : 640 (100.0 %) All done 640 calls (plus 8 warmup) 11.220 ms avg, 11.1 qps 
+min=54 stream=medium target_qps=10.03 | Code 200 : 576 (100.0 %) All done 576 calls (plus 16 warmup) 165.191 ms avg, 10.0 qps 
+min=54 stream=large target_qps=5.01 | Code 200 : 288 (100.0 %) All done 288 calls (plus 16 warmup) 353.350 ms avg, 5.0 qps 
+=== minute 55 (simulated hour 11)
+min=55 stream=large target_qps=4.36 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 330.433 ms avg, 4.3 qps 
+min=55 stream=small target_qps=8.72 | Code 200 : 496 (100.0 %) All done 496 calls (plus 16 warmup) 36.742 ms avg, 8.7 qps 
+min=55 stream=results target_qps=12.53 | Code 200 : 720 (100.0 %) All done 720 calls (plus 8 warmup) 11.030 ms avg, 12.5 qps 
+min=55 stream=medium target_qps=8.72 | Code 200 : 496 (100.0 %) All done 496 calls (plus 16 warmup) 158.576 ms avg, 8.7 qps 
+=== minute 56 (simulated hour 11)
+min=56 stream=large target_qps=4.36 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 340.761 ms avg, 4.3 qps 
+min=56 stream=small target_qps=8.72 | Code 200 : 496 (100.0 %) All done 496 calls (plus 16 warmup) 32.544 ms avg, 8.7 qps 
+min=56 stream=results target_qps=12.53 | Code 200 : 720 (100.0 %) All done 720 calls (plus 8 warmup) 10.252 ms avg, 12.5 qps 
+min=56 stream=medium target_qps=8.72 | Code 200 : 496 (100.0 %) All done 496 calls (plus 16 warmup) 204.740 ms avg, 8.7 qps 
+=== minute 57 (simulated hour 11)
+min=57 stream=large target_qps=4.36 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 391.813 ms avg, 4.3 qps 
+min=57 stream=small target_qps=8.72 | Code 200 : 496 (100.0 %) All done 496 calls (plus 16 warmup) 36.670 ms avg, 8.7 qps 
+min=57 stream=results target_qps=12.53 | Code 200 : 720 (100.0 %) All done 720 calls (plus 8 warmup) 13.694 ms avg, 12.5 qps 
+min=57 stream=medium target_qps=8.72 | Code 200 : 496 (100.0 %) All done 496 calls (plus 16 warmup) 159.594 ms avg, 8.7 qps 
+=== minute 58 (simulated hour 11)
+min=58 stream=large target_qps=4.36 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 328.477 ms avg, 4.3 qps 
+min=58 stream=small target_qps=8.72 | Code 200 : 496 (100.0 %) All done 496 calls (plus 16 warmup) 37.356 ms avg, 8.7 qps 
+min=58 stream=results target_qps=12.53 | Code 200 : 720 (100.0 %) All done 720 calls (plus 8 warmup) 14.095 ms avg, 12.5 qps 
+min=58 stream=medium target_qps=8.72 | Code 200 : 496 (100.0 %) All done 496 calls (plus 16 warmup) 180.803 ms avg, 8.7 qps 
+=== minute 59 (simulated hour 11)
+min=59 stream=large target_qps=4.36 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 345.002 ms avg, 4.3 qps 
+min=59 stream=small target_qps=8.72 | Code 200 : 496 (100.0 %) All done 496 calls (plus 16 warmup) 38.983 ms avg, 8.7 qps 
+min=59 stream=results target_qps=12.53 | Code 200 : 720 (100.0 %) All done 720 calls (plus 8 warmup) 11.014 ms avg, 12.5 qps 
+min=59 stream=medium target_qps=8.72 | Code 200 : 496 (100.0 %) All done 496 calls (plus 16 warmup) 149.467 ms avg, 8.7 qps 
+=== minute 60 (simulated hour 12)
+min=60 stream=large target_qps=3.55 | Code 200 : 192 (100.0 %) All done 192 calls (plus 16 warmup) 315.491 ms avg, 3.5 qps 
+min=60 stream=small target_qps=7.1 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 38.010 ms avg, 7.1 qps 
+min=60 stream=medium target_qps=7.1 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 151.778 ms avg, 7.1 qps 
+min=60 stream=results target_qps=10.89 | Code 200 : 624 (100.0 %) All done 624 calls (plus 8 warmup) 10.043 ms avg, 10.9 qps 
+=== minute 61 (simulated hour 12)
+min=61 stream=large target_qps=3.55 | Code 200 : 192 (100.0 %) All done 192 calls (plus 16 warmup) 410.976 ms avg, 3.5 qps 
+min=61 stream=small target_qps=7.1 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 37.409 ms avg, 7.1 qps 
+min=61 stream=medium target_qps=7.1 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 173.116 ms avg, 7.1 qps 
+min=61 stream=results target_qps=10.89 | Code 200 : 624 (100.0 %) All done 624 calls (plus 8 warmup) 13.374 ms avg, 10.9 qps 
+=== minute 62 (simulated hour 12)
+min=62 stream=large target_qps=3.55 | Code 200 : 192 (100.0 %) All done 192 calls (plus 16 warmup) 411.056 ms avg, 3.5 qps 
+min=62 stream=small target_qps=7.1 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 51.957 ms avg, 7.1 qps 
+min=62 stream=medium target_qps=7.1 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 187.120 ms avg, 7.1 qps 
+min=62 stream=results target_qps=10.89 | Code 200 : 624 (100.0 %) All done 624 calls (plus 8 warmup) 12.827 ms avg, 10.9 qps 
+=== minute 63 (simulated hour 12)
+min=63 stream=large target_qps=3.55 | Code 200 : 192 (100.0 %) All done 192 calls (plus 16 warmup) 414.335 ms avg, 3.5 qps 
+min=63 stream=small target_qps=7.1 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 35.925 ms avg, 7.1 qps 
+min=63 stream=medium target_qps=7.1 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 186.038 ms avg, 7.1 qps 
+min=63 stream=results target_qps=10.89 | Code 200 : 624 (100.0 %) All done 624 calls (plus 8 warmup) 13.278 ms avg, 10.9 qps 
+=== minute 64 (simulated hour 12)
+min=64 stream=large target_qps=3.55 | Code 200 : 192 (100.0 %) All done 192 calls (plus 16 warmup) 462.258 ms avg, 3.5 qps 
+min=64 stream=small target_qps=7.1 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 45.115 ms avg, 7.1 qps 
+min=64 stream=results target_qps=10.89 | Code 200 : 624 (100.0 %) All done 624 calls (plus 8 warmup) 19.767 ms avg, 10.9 qps 
+min=64 stream=medium target_qps=7.1 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 195.117 ms avg, 7.1 qps 
+=== minute 65 (simulated hour 13)
+min=65 stream=small target_qps=7.87 | Code 200 : 448 (100.0 %) All done 448 calls (plus 16 warmup) 42.740 ms avg, 7.9 qps 
+min=65 stream=results target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 8 warmup) 27.076 ms avg, 8.9 qps 
+min=65 stream=medium target_qps=7.87 | Code 200 : 448 (100.0 %) All done 448 calls (plus 16 warmup) 223.591 ms avg, 7.8 qps 
+min=65 stream=large target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 403.448 ms avg, 3.9 qps 
+=== minute 66 (simulated hour 13)
+min=66 stream=small target_qps=7.87 | Code 200 : 448 (100.0 %) All done 448 calls (plus 16 warmup) 44.982 ms avg, 7.9 qps 
+min=66 stream=results target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 8 warmup) 24.716 ms avg, 8.9 qps 
+min=66 stream=medium target_qps=7.87 | Code 200 : 448 (100.0 %) All done 448 calls (plus 16 warmup) 207.672 ms avg, 7.8 qps 
+min=66 stream=large target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 660.764 ms avg, 3.9 qps 
+=== minute 67 (simulated hour 13)
+min=67 stream=small target_qps=7.87 | Code 200 : 448 (100.0 %) All done 448 calls (plus 16 warmup) 60.593 ms avg, 7.9 qps 
+min=67 stream=results target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 8 warmup) 15.539 ms avg, 8.9 qps 
+min=67 stream=medium target_qps=7.87 | Code 200 : 448 (100.0 %) All done 448 calls (plus 16 warmup) 184.592 ms avg, 7.8 qps 
+min=67 stream=large target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 430.544 ms avg, 3.9 qps 
+=== minute 68 (simulated hour 13)
+min=68 stream=small target_qps=7.87 | Code 200 : 448 (100.0 %) All done 448 calls (plus 16 warmup) 45.101 ms avg, 7.9 qps 
+min=68 stream=results target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 8 warmup) 14.741 ms avg, 8.9 qps 
+min=68 stream=medium target_qps=7.87 | Code 200 : 448 (100.0 %) All done 448 calls (plus 16 warmup) 194.693 ms avg, 7.8 qps 
+min=68 stream=large target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 397.041 ms avg, 3.9 qps 
+=== minute 69 (simulated hour 13)
+min=69 stream=small target_qps=7.87 | Code 200 : 448 (100.0 %) All done 448 calls (plus 16 warmup) 56.549 ms avg, 7.9 qps 
+min=69 stream=results target_qps=8.87 | Code 200 : 512 (100.0 %) All done 512 calls (plus 8 warmup) 19.411 ms avg, 8.9 qps 
+min=69 stream=medium target_qps=7.87 | Code 200 : 448 (100.0 %) All done 448 calls (plus 16 warmup) 219.393 ms avg, 7.8 qps 
+min=69 stream=large target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 452.757 ms avg, 3.9 qps 
+=== minute 70 (simulated hour 14)
+min=70 stream=small target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 35.799 ms avg, 9.5 qps 
+min=70 stream=results target_qps=9.83 | Code 200 : 568 (100.0 %) All done 568 calls (plus 8 warmup) 17.082 ms avg, 9.8 qps 
+min=70 stream=medium target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 212.042 ms avg, 9.4 qps 
+min=70 stream=large target_qps=4.74 | Code 200 : 272 (100.0 %) All done 272 calls (plus 16 warmup) 485.333 ms avg, 4.7 qps 
+=== minute 71 (simulated hour 14)
+min=71 stream=results target_qps=9.83 | Code 200 : 568 (100.0 %) All done 568 calls (plus 8 warmup) 17.321 ms avg, 9.8 qps 
+min=71 stream=small target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 58.486 ms avg, 9.5 qps 
+min=71 stream=medium target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 280.690 ms avg, 9.4 qps 
+min=71 stream=large target_qps=4.74 | Code 200 : 272 (100.0 %) All done 272 calls (plus 16 warmup) 495.269 ms avg, 4.7 qps 
+=== minute 72 (simulated hour 14)
+min=72 stream=small target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 39.152 ms avg, 9.5 qps 
+min=72 stream=results target_qps=9.83 | Code 200 : 568 (100.0 %) All done 568 calls (plus 8 warmup) 14.453 ms avg, 9.8 qps 
+min=72 stream=medium target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 186.697 ms avg, 9.5 qps 
+min=72 stream=large target_qps=4.74 | Code 200 : 272 (100.0 %) All done 272 calls (plus 16 warmup) 410.258 ms avg, 4.7 qps 
+=== minute 73 (simulated hour 14)
+min=73 stream=results target_qps=9.83 | Code 200 : 568 (100.0 %) All done 568 calls (plus 8 warmup) 10.165 ms avg, 9.8 qps 
+min=73 stream=small target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 42.344 ms avg, 9.5 qps 
+min=73 stream=medium target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 180.173 ms avg, 9.5 qps 
+min=73 stream=large target_qps=4.74 | Code 200 : 272 (100.0 %) All done 272 calls (plus 16 warmup) 389.238 ms avg, 4.7 qps 
+=== minute 74 (simulated hour 14)
+min=74 stream=small target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 36.863 ms avg, 9.5 qps 
+min=74 stream=results target_qps=9.83 | Code 200 : 568 (100.0 %) All done 568 calls (plus 8 warmup) 14.366 ms avg, 9.8 qps 
+min=74 stream=medium target_qps=9.49 | Code 200 : 544 (100.0 %) All done 544 calls (plus 16 warmup) 157.799 ms avg, 9.5 qps 
+min=74 stream=large target_qps=4.74 | Code 200 : 272 (100.0 %) All done 272 calls (plus 16 warmup) 326.053 ms avg, 4.7 qps 
+=== minute 75 (simulated hour 15)
+min=75 stream=large target_qps=4.05 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 335.434 ms avg, 4.0 qps 
+min=75 stream=results target_qps=11.86 | Code 200 : 680 (100.0 %) All done 680 calls (plus 8 warmup) 15.026 ms avg, 11.9 qps 
+min=75 stream=small target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 34.491 ms avg, 8.1 qps 
+min=75 stream=medium target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 159.176 ms avg, 8.1 qps 
+=== minute 76 (simulated hour 15)
+min=76 stream=large target_qps=4.05 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 356.027 ms avg, 4.0 qps 
+min=76 stream=results target_qps=11.86 | Code 200 : 680 (100.0 %) All done 680 calls (plus 8 warmup) 16.233 ms avg, 11.9 qps 
+min=76 stream=small target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 42.912 ms avg, 8.1 qps 
+min=76 stream=medium target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 181.044 ms avg, 8.1 qps 
+=== minute 77 (simulated hour 15)
+min=77 stream=large target_qps=4.05 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 328.116 ms avg, 4.0 qps 
+min=77 stream=results target_qps=11.86 | Code 200 : 680 (100.0 %) All done 680 calls (plus 8 warmup) 16.680 ms avg, 11.9 qps 
+min=77 stream=small target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 33.122 ms avg, 8.1 qps 
+min=77 stream=medium target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 157.915 ms avg, 8.1 qps 
+=== minute 78 (simulated hour 15)
+min=78 stream=large target_qps=4.05 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 483.506 ms avg, 4.0 qps 
+min=78 stream=results target_qps=11.86 | Code 200 : 680 (100.0 %) All done 680 calls (plus 8 warmup) 18.132 ms avg, 11.9 qps 
+min=78 stream=small target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 35.846 ms avg, 8.1 qps 
+min=78 stream=medium target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 186.551 ms avg, 8.1 qps 
+=== minute 79 (simulated hour 15)
+min=79 stream=large target_qps=4.05 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 382.937 ms avg, 4.0 qps 
+min=79 stream=results target_qps=11.86 | Code 200 : 680 (100.0 %) All done 680 calls (plus 8 warmup) 10.108 ms avg, 11.9 qps 
+min=79 stream=small target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 36.893 ms avg, 8.1 qps 
+min=79 stream=medium target_qps=8.1 | Code 200 : 464 (100.0 %) All done 464 calls (plus 16 warmup) 169.210 ms avg, 8.1 qps 
+=== minute 80 (simulated hour 16)
+min=80 stream=small target_qps=7.17 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 32.462 ms avg, 7.2 qps 
+min=80 stream=medium target_qps=7.17 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 182.864 ms avg, 7.1 qps 
+min=80 stream=results target_qps=10.12 | Code 200 : 584 (100.0 %) All done 584 calls (plus 8 warmup) 10.231 ms avg, 10.1 qps 
+min=80 stream=large target_qps=3.59 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 340.042 ms avg, 3.6 qps 
+=== minute 81 (simulated hour 16)
+min=81 stream=small target_qps=7.17 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 44.632 ms avg, 7.2 qps 
+min=81 stream=medium target_qps=7.17 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 166.239 ms avg, 7.1 qps 
+min=81 stream=results target_qps=10.12 | Code 200 : 584 (100.0 %) All done 584 calls (plus 8 warmup) 11.818 ms avg, 10.1 qps 
+min=81 stream=large target_qps=3.59 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 337.901 ms avg, 3.6 qps 
+=== minute 82 (simulated hour 16)
+min=82 stream=small target_qps=7.17 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 32.729 ms avg, 7.2 qps 
+min=82 stream=medium target_qps=7.17 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 225.606 ms avg, 7.1 qps 
+min=82 stream=results target_qps=10.12 | Code 200 : 584 (100.0 %) All done 584 calls (plus 8 warmup) 11.783 ms avg, 10.1 qps 
+min=82 stream=large target_qps=3.59 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 407.565 ms avg, 3.6 qps 
+=== minute 83 (simulated hour 16)
+min=83 stream=small target_qps=7.17 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 34.564 ms avg, 7.2 qps 
+min=83 stream=medium target_qps=7.17 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 157.501 ms avg, 7.1 qps 
+min=83 stream=results target_qps=10.12 | Code 200 : 584 (100.0 %) All done 584 calls (plus 8 warmup) 10.117 ms avg, 10.1 qps 
+min=83 stream=large target_qps=3.59 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 396.594 ms avg, 3.6 qps 
+=== minute 84 (simulated hour 16)
+min=84 stream=small target_qps=7.17 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 40.194 ms avg, 7.2 qps 
+min=84 stream=medium target_qps=7.17 | Code 200 : 400 (100.0 %) All done 400 calls (plus 16 warmup) 160.246 ms avg, 7.1 qps 
+min=84 stream=results target_qps=10.12 | Code 200 : 584 (100.0 %) All done 584 calls (plus 8 warmup) 9.502 ms avg, 10.1 qps 
+min=84 stream=large target_qps=3.59 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 326.946 ms avg, 3.6 qps 
+=== minute 85 (simulated hour 17)
+min=85 stream=small target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 40.038 ms avg, 5.8 qps 
+min=85 stream=medium target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 160.497 ms avg, 5.8 qps 
+min=85 stream=large target_qps=2.89 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 340.635 ms avg, 2.9 qps 
+min=85 stream=results target_qps=8.97 | Code 200 : 520 (100.0 %) All done 520 calls (plus 8 warmup) 9.717 ms avg, 9.0 qps 
+=== minute 86 (simulated hour 17)
+min=86 stream=small target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 33.112 ms avg, 5.8 qps 
+min=86 stream=medium target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 158.045 ms avg, 5.8 qps 
+min=86 stream=large target_qps=2.89 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 338.770 ms avg, 2.9 qps 
+min=86 stream=results target_qps=8.97 | Code 200 : 520 (100.0 %) All done 520 calls (plus 8 warmup) 9.570 ms avg, 9.0 qps 
+=== minute 87 (simulated hour 17)
+min=87 stream=small target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 34.738 ms avg, 5.8 qps 
+min=87 stream=medium target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 170.124 ms avg, 5.8 qps 
+min=87 stream=large target_qps=2.89 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 349.669 ms avg, 2.9 qps 
+min=87 stream=results target_qps=8.97 | Code 200 : 520 (100.0 %) All done 520 calls (plus 8 warmup) 10.795 ms avg, 9.0 qps 
+=== minute 88 (simulated hour 17)
+min=88 stream=small target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 36.465 ms avg, 5.8 qps 
+min=88 stream=medium target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 183.955 ms avg, 5.8 qps 
+min=88 stream=large target_qps=2.89 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 404.804 ms avg, 2.9 qps 
+min=88 stream=results target_qps=8.97 | Code 200 : 520 (100.0 %) All done 520 calls (plus 8 warmup) 12.028 ms avg, 9.0 qps 
+=== minute 89 (simulated hour 17)
+min=89 stream=small target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 44.497 ms avg, 5.8 qps 
+min=89 stream=medium target_qps=5.78 | Code 200 : 320 (100.0 %) All done 320 calls (plus 16 warmup) 179.240 ms avg, 5.8 qps 
+min=89 stream=large target_qps=2.89 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 423.794 ms avg, 2.9 qps 
+min=89 stream=results target_qps=8.97 | Code 200 : 520 (100.0 %) All done 520 calls (plus 8 warmup) 11.988 ms avg, 9.0 qps 
+=== minute 90 (simulated hour 18)
+min=90 stream=large target_qps=2.08 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 403.041 ms avg, 2.1 qps 
+min=90 stream=results target_qps=7.23 | Code 200 : 416 (100.0 %) All done 416 calls (plus 8 warmup) 11.175 ms avg, 7.2 qps 
+min=90 stream=small target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 39.667 ms avg, 4.2 qps 
+min=90 stream=medium target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 186.479 ms avg, 4.1 qps 
+=== minute 91 (simulated hour 18)
+min=91 stream=large target_qps=2.08 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 395.169 ms avg, 2.1 qps 
+min=91 stream=results target_qps=7.23 | Code 200 : 416 (100.0 %) All done 416 calls (plus 8 warmup) 14.692 ms avg, 7.2 qps 
+min=91 stream=small target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 36.577 ms avg, 4.2 qps 
+min=91 stream=medium target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 208.714 ms avg, 4.1 qps 
+=== minute 92 (simulated hour 18)
+min=92 stream=large target_qps=2.08 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 419.922 ms avg, 2.1 qps 
+min=92 stream=results target_qps=7.23 | Code 200 : 416 (100.0 %) All done 416 calls (plus 8 warmup) 10.529 ms avg, 7.2 qps 
+min=92 stream=small target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 32.365 ms avg, 4.2 qps 
+min=92 stream=medium target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 183.396 ms avg, 4.1 qps 
+=== minute 93 (simulated hour 18)
+min=93 stream=large target_qps=2.08 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 457.635 ms avg, 2.1 qps 
+min=93 stream=results target_qps=7.23 | Code 200 : 416 (100.0 %) All done 416 calls (plus 8 warmup) 10.093 ms avg, 7.2 qps 
+min=93 stream=small target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 39.395 ms avg, 4.2 qps 
+min=93 stream=medium target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 213.553 ms avg, 4.1 qps 
+=== minute 94 (simulated hour 18)
+min=94 stream=large target_qps=2.08 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 413.075 ms avg, 2.1 qps 
+min=94 stream=results target_qps=7.23 | Code 200 : 416 (100.0 %) All done 416 calls (plus 8 warmup) 12.907 ms avg, 7.2 qps 
+min=94 stream=small target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 37.999 ms avg, 4.2 qps 
+min=94 stream=medium target_qps=4.16 | Code 200 : 240 (100.0 %) All done 240 calls (plus 16 warmup) 190.765 ms avg, 4.1 qps 
+=== minute 95 (simulated hour 19)
+min=95 stream=large target_qps=1.85 | Code 200 : 96 (100.0 %) All done 96 calls (plus 16 warmup) 433.165 ms avg, 1.8 qps 
+min=95 stream=small target_qps=3.7 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 35.199 ms avg, 3.7 qps 
+min=95 stream=results target_qps=5.21 | Code 200 : 296 (100.0 %) All done 296 calls (plus 8 warmup) 12.363 ms avg, 5.2 qps 
+min=95 stream=medium target_qps=3.7 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 174.186 ms avg, 3.7 qps 
+=== minute 96 (simulated hour 19)
+min=96 stream=large target_qps=1.85 | Code 200 : 96 (100.0 %) All done 96 calls (plus 16 warmup) 514.243 ms avg, 1.8 qps 
+min=96 stream=small target_qps=3.7 | Code  -1 : 2 (1.0 %) Code 200 : 206 (99.0 %) All done 208 calls (plus 16 warmup) 44.211 ms avg, 3.7 qps 
+min=96 stream=results target_qps=5.21 | Code 200 : 296 (100.0 %) All done 296 calls (plus 8 warmup) 10.205 ms avg, 5.2 qps 
+min=96 stream=medium target_qps=3.7 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 204.274 ms avg, 3.7 qps 
+=== minute 97 (simulated hour 19)
+min=97 stream=large target_qps=1.85 | Code 200 : 96 (100.0 %) All done 96 calls (plus 16 warmup) 563.867 ms avg, 1.8 qps 
+min=97 stream=small target_qps=3.7 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 50.470 ms avg, 3.7 qps 
+min=97 stream=results target_qps=5.21 | Code 200 : 296 (100.0 %) All done 296 calls (plus 8 warmup) 11.319 ms avg, 5.2 qps 
+min=97 stream=medium target_qps=3.7 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 283.129 ms avg, 3.7 qps 
+=== minute 98 (simulated hour 19)
+min=98 stream=large target_qps=1.85 | Code 200 : 96 (100.0 %) All done 96 calls (plus 16 warmup) 584.759 ms avg, 1.8 qps 
+min=98 stream=small target_qps=3.7 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 45.736 ms avg, 3.7 qps 
+min=98 stream=results target_qps=5.21 | Code 200 : 296 (100.0 %) All done 296 calls (plus 8 warmup) 11.987 ms avg, 5.2 qps 
+min=98 stream=medium target_qps=3.7 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 304.451 ms avg, 3.7 qps 
+=== minute 99 (simulated hour 19)
+min=99 stream=large target_qps=1.85 | Code 200 : 96 (100.0 %) All done 96 calls (plus 16 warmup) 565.847 ms avg, 1.8 qps 
+min=99 stream=results target_qps=5.21 | Code 200 : 296 (100.0 %) All done 296 calls (plus 8 warmup) 12.459 ms avg, 5.2 qps 
+min=99 stream=small target_qps=3.7 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 43.462 ms avg, 3.7 qps 
+min=99 stream=medium target_qps=3.7 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 324.198 ms avg, 3.7 qps 
+=== minute 100 (simulated hour 20)
+min=100 stream=large target_qps=1.81 | Code 200 : 96 (100.0 %) All done 96 calls (plus 16 warmup) 550.331 ms avg, 1.8 qps 
+min=100 stream=results target_qps=4.63 | Code 200 : 264 (100.0 %) All done 264 calls (plus 8 warmup) 14.736 ms avg, 4.6 qps 
+min=100 stream=small target_qps=3.62 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 42.292 ms avg, 3.6 qps 
+min=100 stream=medium target_qps=3.62 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 242.499 ms avg, 3.6 qps 
+=== minute 101 (simulated hour 20)
+min=101 stream=large target_qps=1.81 | Code 200 : 96 (100.0 %) All done 96 calls (plus 16 warmup) 553.199 ms avg, 1.8 qps 
+min=101 stream=results target_qps=4.63 | Code 200 : 264 (100.0 %) All done 264 calls (plus 8 warmup) 15.090 ms avg, 4.6 qps 
+min=101 stream=small target_qps=3.62 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 40.593 ms avg, 3.6 qps 
+min=101 stream=medium target_qps=3.62 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 282.584 ms avg, 3.6 qps 
+=== minute 102 (simulated hour 20)
+min=102 stream=large target_qps=1.81 | Code 200 : 96 (100.0 %) All done 96 calls (plus 16 warmup) 553.375 ms avg, 1.8 qps 
+min=102 stream=results target_qps=4.63 | Code 200 : 264 (100.0 %) All done 264 calls (plus 8 warmup) 10.169 ms avg, 4.6 qps 
+min=102 stream=small target_qps=3.62 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 41.859 ms avg, 3.6 qps 
+min=102 stream=medium target_qps=3.62 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 232.974 ms avg, 3.6 qps 
+=== minute 103 (simulated hour 20)
+min=103 stream=large target_qps=1.81 | Code 200 : 96 (100.0 %) All done 96 calls (plus 16 warmup) 533.242 ms avg, 1.8 qps 
+min=103 stream=results target_qps=4.63 | Code 200 : 264 (100.0 %) All done 264 calls (plus 8 warmup) 10.775 ms avg, 4.6 qps 
+min=103 stream=small target_qps=3.62 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 51.537 ms avg, 3.6 qps 
+min=103 stream=medium target_qps=3.62 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 249.610 ms avg, 3.6 qps 
+=== minute 104 (simulated hour 20)
+min=104 stream=large target_qps=1.81 | Code 200 : 96 (100.0 %) All done 96 calls (plus 16 warmup) 632.470 ms avg, 1.8 qps 
+min=104 stream=results target_qps=4.63 | Code 200 : 264 (100.0 %) All done 264 calls (plus 8 warmup) 22.848 ms avg, 4.6 qps 
+min=104 stream=small target_qps=3.62 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 45.215 ms avg, 3.6 qps 
+min=104 stream=medium target_qps=3.62 | Code 200 : 208 (100.0 %) All done 208 calls (plus 16 warmup) 240.415 ms avg, 3.6 qps 
+=== minute 105 (simulated hour 21)
+min=105 stream=results target_qps=4.53 | Code 200 : 256 (100.0 %) All done 256 calls (plus 8 warmup) 13.738 ms avg, 4.5 qps 
+min=105 stream=small target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 45.195 ms avg, 3.9 qps 
+min=105 stream=medium target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 235.153 ms avg, 3.9 qps 
+min=105 stream=large target_qps=1.97 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 568.855 ms avg, 1.9 qps 
+=== minute 106 (simulated hour 21)
+min=106 stream=results target_qps=4.53 | Code 200 : 256 (100.0 %) All done 256 calls (plus 8 warmup) 15.794 ms avg, 4.5 qps 
+min=106 stream=small target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 47.786 ms avg, 3.9 qps 
+min=106 stream=medium target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 232.314 ms avg, 3.9 qps 
+min=106 stream=large target_qps=1.97 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 557.348 ms avg, 1.9 qps 
+=== minute 107 (simulated hour 21)
+min=107 stream=results target_qps=4.53 | Code 200 : 256 (100.0 %) All done 256 calls (plus 8 warmup) 10.328 ms avg, 4.5 qps 
+min=107 stream=small target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 39.557 ms avg, 3.9 qps 
+min=107 stream=medium target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 237.376 ms avg, 3.9 qps 
+min=107 stream=large target_qps=1.97 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 574.223 ms avg, 1.9 qps 
+=== minute 108 (simulated hour 21)
+min=108 stream=results target_qps=4.53 | Code 200 : 256 (100.0 %) All done 256 calls (plus 8 warmup) 14.840 ms avg, 4.5 qps 
+min=108 stream=small target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 41.470 ms avg, 3.9 qps 
+min=108 stream=medium target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 239.761 ms avg, 3.9 qps 
+min=108 stream=large target_qps=1.97 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 590.703 ms avg, 1.9 qps 
+=== minute 109 (simulated hour 21)
+min=109 stream=results target_qps=4.53 | Code 200 : 256 (100.0 %) All done 256 calls (plus 8 warmup) 15.231 ms avg, 4.5 qps 
+min=109 stream=small target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 48.480 ms avg, 3.9 qps 
+min=109 stream=medium target_qps=3.93 | Code 200 : 224 (100.0 %) All done 224 calls (plus 16 warmup) 236.888 ms avg, 3.9 qps 
+min=109 stream=large target_qps=1.97 | Code 200 : 112 (100.0 %) All done 112 calls (plus 16 warmup) 544.105 ms avg, 1.9 qps 
+=== minute 110 (simulated hour 22)
+min=110 stream=large target_qps=1.31 | Code 200 : 64 (100.0 %) All done 64 calls (plus 16 warmup) 526.263 ms avg, 1.3 qps 
+min=110 stream=small target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 46.051 ms avg, 2.6 qps 
+min=110 stream=medium target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 300.800 ms avg, 2.6 qps 
+min=110 stream=results target_qps=4.92 | Code 200 : 280 (100.0 %) All done 280 calls (plus 8 warmup) 10.517 ms avg, 4.9 qps 
+=== minute 111 (simulated hour 22)
+min=111 stream=large target_qps=1.31 | Code 200 : 64 (100.0 %) All done 64 calls (plus 16 warmup) 521.415 ms avg, 1.3 qps 
+min=111 stream=small target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 45.255 ms avg, 2.6 qps 
+min=111 stream=medium target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 240.657 ms avg, 2.6 qps 
+min=111 stream=results target_qps=4.92 | Code 200 : 280 (100.0 %) All done 280 calls (plus 8 warmup) 11.074 ms avg, 4.9 qps 
+=== minute 112 (simulated hour 22)
+min=112 stream=large target_qps=1.31 | Code 200 : 64 (100.0 %) All done 64 calls (plus 16 warmup) 520.704 ms avg, 1.3 qps 
+min=112 stream=small target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 53.597 ms avg, 2.6 qps 
+min=112 stream=medium target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 218.907 ms avg, 2.6 qps 
+min=112 stream=results target_qps=4.92 | Code 200 : 280 (100.0 %) All done 280 calls (plus 8 warmup) 11.362 ms avg, 4.9 qps 
+=== minute 113 (simulated hour 22)
+min=113 stream=large target_qps=1.31 | Code 200 : 64 (100.0 %) All done 64 calls (plus 16 warmup) 518.094 ms avg, 1.3 qps 
+min=113 stream=small target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 52.298 ms avg, 2.6 qps 
+min=113 stream=medium target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 247.113 ms avg, 2.6 qps 
+min=113 stream=results target_qps=4.92 | Code 200 : 280 (100.0 %) All done 280 calls (plus 8 warmup) 14.840 ms avg, 4.9 qps 
+=== minute 114 (simulated hour 22)
+min=114 stream=large target_qps=1.31 | Code 200 : 64 (100.0 %) All done 64 calls (plus 16 warmup) 511.932 ms avg, 1.3 qps 
+min=114 stream=small target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 67.584 ms avg, 2.6 qps 
+min=114 stream=medium target_qps=2.62 | Code 200 : 144 (100.0 %) All done 144 calls (plus 16 warmup) 238.473 ms avg, 2.6 qps 
+min=114 stream=results target_qps=4.92 | Code 200 : 280 (100.0 %) All done 280 calls (plus 8 warmup) 10.679 ms avg, 4.9 qps 
+=== minute 115 (simulated hour 23)
+min=115 stream=results target_qps=3.28 | Code 200 : 184 (100.0 %) All done 184 calls (plus 8 warmup) 11.371 ms avg, 3.3 qps 
+min=115 stream=small target_qps=2.78 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 47.669 ms avg, 2.8 qps 
+min=115 stream=medium target_qps=2.78 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 249.836 ms avg, 2.8 qps 
+min=115 stream=large target_qps=1.39 | Code 200 : 80 (100.0 %) All done 80 calls (plus 16 warmup) 516.045 ms avg, 1.4 qps 
+=== minute 116 (simulated hour 23)
+min=116 stream=results target_qps=3.28 | Code 200 : 184 (100.0 %) All done 184 calls (plus 8 warmup) 7.031 ms avg, 3.3 qps 
+min=116 stream=small target_qps=2.78 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 46.334 ms avg, 2.8 qps 
+min=116 stream=medium target_qps=2.78 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 222.627 ms avg, 2.8 qps 
+min=116 stream=large target_qps=1.39 | Code 200 : 80 (100.0 %) All done 80 calls (plus 16 warmup) 509.672 ms avg, 1.4 qps 
+=== minute 117 (simulated hour 23)
+min=117 stream=results target_qps=3.28 | Code 200 : 184 (100.0 %) All done 184 calls (plus 8 warmup) 7.540 ms avg, 3.3 qps 
+min=117 stream=small target_qps=2.78 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 51.961 ms avg, 2.8 qps 
+min=117 stream=medium target_qps=2.78 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 220.463 ms avg, 2.8 qps 
+min=117 stream=large target_qps=1.39 | Code 200 : 80 (100.0 %) All done 80 calls (plus 16 warmup) 512.710 ms avg, 1.4 qps 
+=== minute 118 (simulated hour 23)
+min=118 stream=results target_qps=3.28 | Code 200 : 184 (100.0 %) All done 184 calls (plus 8 warmup) 17.204 ms avg, 3.3 qps 
+min=118 stream=small target_qps=2.78 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 61.609 ms avg, 2.8 qps 
+min=118 stream=medium target_qps=2.78 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 261.420 ms avg, 2.8 qps 
+min=118 stream=large target_qps=1.39 | Code 200 : 80 (100.0 %) All done 80 calls (plus 16 warmup) 535.861 ms avg, 1.4 qps 
+=== minute 119 (simulated hour 23)
+min=119 stream=results target_qps=3.28 | Code 200 : 184 (100.0 %) All done 184 calls (plus 8 warmup) 12.761 ms avg, 3.3 qps 
+min=119 stream=small target_qps=2.78 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 60.404 ms avg, 2.8 qps 
+min=119 stream=medium target_qps=2.78 | Code 200 : 160 (100.0 %) All done 160 calls (plus 16 warmup) 219.151 ms avg, 2.8 qps 
+min=119 stream=large target_qps=1.39 | Code 200 : 80 (100.0 %) All done 80 calls (plus 16 warmup) 506.142 ms avg, 1.4 qps 
+REPLAY_END_EPOCH=1795473062

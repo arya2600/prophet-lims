@@ -1,0 +1,10 @@
+run,strategy,pattern,sla_samples_%,p95_samples_ms,sla_results_%,p95_results_ms,sla_overall_%,requests,errors_5xx,scaleup_events,ready_in_time_%,mean_scaleout_lag_s,max_scaleout_lag_s,mean_scaledown_s,under_pod_min,over_pod_min,pod_hours,est_cost_eur,sla_batches_%,p95_batches_ms
+hpa_steady,hpa,steady,99.14,582.7,99.91,26.6,99.39,175491,0,3,0.0,65.0,90.0,1076.2,3.2,118.8,6.846,0.0856,,
+scheduled_steady,scheduled,steady,99.51,595.2,99.97,28.4,99.66,175410,0,3,100.0,0.0,0.0,540.0,0.0,126.0,7.017,0.0877,,
+predictive_steady,predictive,steady,99.46,569.3,99.98,24.8,99.63,175578,0,3,66.7,30.0,90.0,1065.0,1.5,110.0,6.725,0.0841,,
+hpa_burst,hpa,burst,98.87,612.2,99.93,32.9,98.47,175354,0,6,33.3,60.0,90.0,807.5,9.0,136.2,7.287,0.0911,47.44,3421.4
+scheduled_burst,scheduled,burst,99.23,608.4,99.93,31.8,98.81,175197,0,6,66.7,30.0,90.0,757.5,6.0,133.0,7.283,0.091,54.88,3352.3
+predictive_burst,predictive,burst,99.31,592.2,99.91,32.3,98.79,175624,0,6,83.3,15.0,90.0,707.5,1.5,134.5,7.383,0.0923,50.33,3342.1
+hpa_overnight,hpa,overnight,98.63,698.1,99.9,38.8,98.52,174177,0,7,57.1,55.7,135.0,510.0,12.0,143.5,7.275,0.0909,32.02,4594.5
+scheduled_overnight,scheduled,overnight,98.53,723.3,99.88,44.1,98.32,174267,0,7,85.7,19.3,135.0,502.5,7.5,141.8,7.321,0.0915,11.67,6253.1
+predictive_overnight,predictive,overnight,98.62,702.5,99.88,43.2,98.52,174432,0,7,85.7,21.4,150.0,455.6,2.5,132.5,7.25,0.0906,35.46,3574.0

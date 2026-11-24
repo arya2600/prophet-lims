@@ -1,0 +1,39 @@
+18:21:42  ===== RUN hpa_steady (120 min) =====
+18:21:42  Reset: removing autoscalers and replay jobs, back to 1 pod
+18:21:55  Settling for 120s at 1 pod
+horizontalpodautoscaler.autoscaling/lims-api-hpa created
+18:23:55  Replay starts at 18:26:00
+20:26:37  Finished hpa_steady: status=ok, NO SUMMARY lines=0
+20:26:37  ===== RUN scheduled_steady (120 min) =====
+20:26:37  Reset: removing autoscalers and replay jobs, back to 1 pod
+20:26:50  Settling for 120s at 1 pod
+scaledobject.keda.sh/lims-api-scheduled created
+20:28:52  Replay starts at 20:31:00
+22:31:11  Finished scheduled_steady: status=ok, NO SUMMARY lines=0
+22:31:11  ===== RUN predictive_steady (120 min) =====
+22:31:11  Reset: removing autoscalers and replay jobs, back to 1 pod
+22:31:24  Settling for 120s at 1 pod
+scaledobject.keda.sh/lims-api-predictive created
+22:33:28  Replay starts at 22:36:00
+00:36:17  Finished predictive_steady: status=ok, NO SUMMARY lines=0
+00:36:17  ===== RUN hpa_burst (120 min) =====
+00:36:17  Reset: removing autoscalers and replay jobs, back to 1 pod
+00:36:30  Settling for 120s at 1 pod
+horizontalpodautoscaler.autoscaling/lims-api-hpa created
+00:38:31  Replay starts at 00:41:00
+02:41:10  Finished hpa_burst: status=ok, NO SUMMARY lines=0
+02:41:10  ===== RUN scheduled_burst (120 min) =====
+02:41:10  Reset: removing autoscalers and replay jobs, back to 1 pod
+02:41:22  Settling for 120s at 1 pod
+scaledobject.keda.sh/lims-api-scheduled created
+02:43:23  Replay starts at 02:46:00
+04:46:10  Finished scheduled_burst: status=ok, NO SUMMARY lines=0
+04:46:10  ===== RUN predictive_burst (120 min) =====
+04:46:10  Reset: removing autoscalers and replay jobs, back to 1 pod
+04:46:23  Settling for 120s at 1 pod
+scaledobject.keda.sh/lims-api-predictive created
+04:48:25  Replay starts at 04:51:00
+06:51:10  Finished predictive_burst: status=ok, NO SUMMARY lines=0
+06:51:10  Reset: removing autoscalers and replay jobs, back to 1 pod
+06:51:23  Settling for 120s at 1 pod
+06:53:23  All runs complete. See results/runs.csv

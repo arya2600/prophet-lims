@@ -1,0 +1,10 @@
+run_id,strategy,pattern,minutes,planned_start,replay_start,replay_end,status
+hpa_steady,hpa,steady,120,1795458360,1795458365,1795465565,ok
+scheduled_steady,scheduled,steady,120,1795465860,1795465863,1795473062,ok
+predictive_steady,predictive,steady,120,1795473360,1795473362,1795480561,ok
+hpa_burst,hpa,burst,120,1795480860,1795480862,1795488061,ok
+scheduled_burst,scheduled,burst,120,1795488360,1795488363,1795495562,ok
+predictive_burst,predictive,burst,120,1795495860,1795495862,1795503061,ok
+hpa_overnight,hpa,overnight,120,1795512960,1795512966,1795520164,ok
+scheduled_overnight,scheduled,overnight,120,1795520460,1795520463,1795527661,ok
+predictive_overnight,predictive,overnight,120,1795527960,1795527962,1795535160,ok

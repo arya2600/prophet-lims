@@ -1,0 +1,21 @@
+09:31:54  ===== RUN hpa_overnight (120 min) =====
+09:31:54  Reset: removing autoscalers and replay jobs, back to 1 pod
+09:31:56  Settling for 120s at 1 pod
+horizontalpodautoscaler.autoscaling/lims-api-hpa created
+09:33:56  Replay starts at 09:36:00
+11:36:14  Finished hpa_overnight: status=ok, NO SUMMARY lines=0
+11:36:14  ===== RUN scheduled_overnight (120 min) =====
+11:36:14  Reset: removing autoscalers and replay jobs, back to 1 pod
+11:36:27  Settling for 120s at 1 pod
+scaledobject.keda.sh/lims-api-scheduled created
+11:38:28  Replay starts at 11:41:00
+13:41:14  Finished scheduled_overnight: status=ok, NO SUMMARY lines=0
+13:41:14  ===== RUN predictive_overnight (120 min) =====
+13:41:14  Reset: removing autoscalers and replay jobs, back to 1 pod
+13:41:27  Settling for 120s at 1 pod
+scaledobject.keda.sh/lims-api-predictive created
+13:43:31  Replay starts at 13:46:00
+15:46:14  Finished predictive_overnight: status=ok, NO SUMMARY lines=0
+15:46:14  Reset: removing autoscalers and replay jobs, back to 1 pod
+15:46:26  Settling for 120s at 1 pod
+15:48:26  All runs complete. See results/runs.csv
