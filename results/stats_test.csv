@@ -1,0 +1,11 @@
+pattern,window,comparison,n,median_pred_ms,median_other_ms,median_diff_ms,p_value
+steady,whole day,predictive vs hpa,476,558.8,545.4,-0.6,0.7827
+steady,whole day,predictive vs scheduled,476,558.8,580.7,-7.8,0.0164
+burst,whole day,predictive vs hpa,476,563.1,593.4,-5.0,0.1106
+burst,batch hours,predictive vs hpa,80,616.3,659.7,-17.7,0.0648
+burst,whole day,predictive vs scheduled,476,563.1,586.1,-8.6,0.0012
+burst,batch hours,predictive vs scheduled,80,616.3,664.0,-46.5,0.0058
+overnight,whole day,predictive vs hpa,476,670.0,650.9,9.9,0.0484
+overnight,batch hours,predictive vs hpa,40,1213.8,1061.8,121.6,0.0394
+overnight,whole day,predictive vs scheduled,476,670.0,684.7,-3.8,0.0853
+overnight,batch hours,predictive vs scheduled,40,1213.8,1300.5,12.3,0.2766

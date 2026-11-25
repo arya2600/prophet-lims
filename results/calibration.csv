@@ -1,0 +1,10 @@
+run,pattern,cpu_ms_per_specimen,capacity_specimens_per_s
+hpa_steady,steady,33.81,5.18
+scheduled_steady,steady,35.01,5.0
+predictive_steady,steady,33.95,5.15
+hpa_burst,burst,34.04,5.14
+scheduled_burst,burst,33.89,5.16
+predictive_burst,burst,34.0,5.15
+hpa_overnight,overnight,35.0,5.0
+scheduled_overnight,overnight,35.0,5.0
+predictive_overnight,overnight,35.03,5.0

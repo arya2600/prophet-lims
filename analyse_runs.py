@@ -6,6 +6,7 @@ import urllib.request
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
+import os
 
 # Usage: python analyse_runs.py [runs.csv] [output folder]
 RUNS = sys.argv[1] if len(sys.argv) > 1 else "results/runs.csv"
@@ -58,7 +59,7 @@ def within(b, threshold_s):
     return ok, total
 
 def needed_per_minute(pattern):
-    plan = pd.read_csv(f"results/replay_{pattern}.csv")
+    plan = pd.read_csv(f"results/replay_{pattern}{os.environ.get('PLAN_SUFFIX', '')}.csv")
     return np.clip(np.ceil(plan.est_pods_at_70pct.values), 1, MAX_PODS).astype(int)
 
 def lag_metrics(rep, start, need):
