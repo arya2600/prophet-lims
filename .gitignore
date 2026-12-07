@@ -3,3 +3,4 @@ data/
 __pycache__/
 .DS_Store
 results/mimic_hourly_series.csv
+results/old_tuesday/
